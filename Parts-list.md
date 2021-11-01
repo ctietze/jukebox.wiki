@@ -17,6 +17,7 @@
 ## RFID
 * Neuftech USB RFID ID Card Reader
 * EM4100 Contactless 125kHz RFID Proximity ID Entry Access Card 
+* USB 2.0 USB Micro-B to USB Mini-B, 0,2 m
 
 ## Chassis
 * 8mm Birch plywood
